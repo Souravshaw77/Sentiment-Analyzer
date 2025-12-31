@@ -1,0 +1,7 @@
+streamlit
+tweepy 
+textblob 
+plotly 
+wordcloud 
+matplotlib 
+pandas
